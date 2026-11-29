@@ -6,7 +6,9 @@
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Diya Pandey: Computer Science and Applied Mathematics at Lehigh University. Machine learning for scientific problems.">
 <title>Diya Pandey</title>
-<link rel="icon" href="images/diya_website.jpeg" type="image/png">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 :root{--bg:#fdfdfc;--fg:#2b2b2b;--mute:#6b6b6b;--link:#1a4f8b;--rule:#e4e4e1;--leafl:40%;--card:#ffffff;--shadow:0 10px 28px rgba(60,100,70,.14);color-scheme:light}
@@ -39,12 +41,15 @@ button{font:inherit;background:none;border:0;padding:0;text-decoration:underline
 section.card{margin:0 0 1.75rem;padding:1.4rem 1.6rem .6rem;background:var(--card);border:1px solid var(--rule);border-radius:10px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
 section.card:hover,section.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:hsl(130 30% 60%)}
 ol.timeline{list-style:none;margin:0 0 1rem;padding:0 0 0 1.4rem;border-left:2px solid var(--rule)}
-ol.timeline li{position:relative;margin:0 0 1.6rem;padding-left:.4rem}
-ol.timeline li::before{content:"";position:absolute;left:calc(-1.4rem - 7px);top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid hsl(130 38% var(--leafl));transition:background .2s,transform .2s}
-ol.timeline li:hover::before{background:hsl(130 38% var(--leafl));transform:scale(1.25)}
+ol.timeline>li{position:relative;margin:0 0 1.6rem;padding-left:.4rem}
+ol.timeline>li::before{content:"";position:absolute;left:calc(-1.4rem - 7px);top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid hsl(130 38% var(--leafl));transition:background .2s,transform .2s}
+ol.timeline>li:hover::before{background:hsl(130 38% var(--leafl));transform:scale(1.25)}
 .when{display:block;font-size:.85rem;letter-spacing:.02em;color:var(--mute)}
 .tl-title{display:block}
 ol.timeline p{margin:.3rem 0 0}
+ol.timeline ul{margin:.45rem 0 0;padding-left:1.1rem}
+ol.timeline ul li{margin:0 0 .35rem}
+.role{display:block;color:var(--mute);font-size:.95rem}
 details{margin:0 0 1.25rem}
 summary{cursor:pointer;color:var(--link);width:max-content}
 details p{margin:.6rem 0 0}
@@ -55,14 +60,14 @@ footer{margin-top:3.5rem;font-size:.9rem;color:var(--mute)}
   .photo{width:11rem}
   h1{margin-top:1rem}
 }
-@media(prefers-reduced-motion:reduce){body,section.card{transition:none}section.card:hover,section.card:focus-within{transform:none}h1.typed span{animation:none;opacity:1;transform:none}ol.timeline li::before{transition:none}}
+@media(prefers-reduced-motion:reduce){body,section.card{transition:none}section.card:hover,section.card:focus-within{transform:none}h1.typed span{animation:none;opacity:1;transform:none}ol.timeline>li::before{transition:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <aside>
-  <img class="photo" src="images/diya_website.jpeg" alt="Photo of Diya" width="256" height="341">
+  <img class="photo" src="images/photo.jpg" alt="Photo of Diya" width="256" height="341">
   <h1 id="name">Diya Pandey</h1>
   <p class="mute small">Computer Science and Applied Mathematics, Lehigh University, class of 2027</p>
   <p class="small">diya [dot] pandey [at] lehigh [dot] edu</p>
@@ -86,38 +91,77 @@ footer{margin-top:3.5rem;font-size:.9rem;color:var(--mute)}
 <h2>work</h2>
 <ol class="timeline">
 <li><span class="when">fall 2026 to present</span>
-<span class="tl-title"><strong>Machine Unlearning in Large Language Models</strong>, independent study</span>
-<p>With Dr. Lifang He, I study whether knowledge learned in pretraining is harder to unlearn than knowledge added in post-training, measuring forgetting against retained general capability. I reproduced the TinyStories experiments from <em>Beyond Data Filtering</em> and am designing follow-up experiments.</p></li>
-
+<span class="tl-title"><strong>Machine Unlearning in Large Language Models</strong></span>
+<span class="role">Independent Study, Advisor: Dr. Lifang He</span>
+<ul>
+<li>Studying whether knowledge acquired in pretraining is harder to unlearn than knowledge added in post-training (fine-tuning and alignment), measuring forgetting against retained general capability</li>
+<li>Reproduced the TinyStories experiments from <em>Beyond Data Filtering</em>, comparing unlearning with pretraining data filtering; reviewed the unlearning literature to design follow-up experiments</li>
+</ul></li>
 <li><span class="when">summer 2026</span>
-<span class="tl-title"><strong>Diffusion Models for Atmospheric Turbulence Super-Resolution</strong>, undergraduate researcher</span>
-<p>With Dr. Aditya Aiyer, I benchmarked a VAE, a CNN U-Net, an adversarial neural operator, DDPM, and DDIM on the Johns Hopkins Turbulence Database, and checked whether reconstructed velocity fields recover the small-scale fluctuations lost in coarse-graining. Paper under submission.</p></li>
-
+<span class="tl-title"><strong>Diffusion Models for Atmospheric Turbulence Super-Resolution</strong></span>
+<span class="role">Undergraduate Researcher, Advisor: Dr. Aditya Aiyer</span>
+<ul>
+<li>Benchmarked five deep learning architectures (VAE, CNN U-Net, adversarial neural operator, DDPM, and DDIM) for super-resolution on the Johns Hopkins Turbulence Database</li>
+<li>Evaluated downstream physics: whether reconstructed velocity fields recover the small-scale fluctuations lost during coarse-graining</li>
+</ul></li>
 <li><span class="when">april 2026 to present</span>
-<span class="tl-title"><strong>Mechanistic Interpretability of Chemical Language Models</strong>, undergraduate researcher</span>
-<p>With Dr. Yue Yu, I train Top-K sparse autoencoders on 1.7M polymer embeddings from a chemical language model (Poly4mer / SMI-TED), then use logistic regression probes and zero-ablation to show which learned features encode molar group information.</p></li>
-
+<span class="tl-title"><strong>Mechanistic Interpretability of Chemical Language Models</strong></span>
+<span class="role">Undergraduate Researcher, Advisor: Dr. Yue Yu</span>
+<ul>
+<li>Trained Top-K sparse autoencoders (SAEs) on 1.7M polymer embeddings (768-d, from Poly4mer / SMI-TED) to extract interpretable features</li>
+<li>Built multinomial logistic regression probes on SAE features to predict molar group; validated interpretability via zero-ablation, showing specific features encode molar property information</li>
+</ul></li>
 <li><span class="when">january to december 2026</span>
-<span class="tl-title"><strong>Skillion Hawkeye AI Models</strong>, capstone project</span>
-<p>With Dr. Michael Rusak, I built a facial recognition pipeline with YOLO, SORT, FaceNet, and MTCNN for an industry sponsor, tested it on datasets covering individual and group settings, and ran iterative user testing.</p></li>
-
-<li><span class="when">august 2024 to may 2026</span>
-<span class="tl-title"><strong>President, Girls Who Code, Lehigh Chapter</strong></span>
-<p>Recruited 50+ members, led 15+ events, and secured $9,000+ in sponsorships for the Harvard WeCode conference, raising Lehigh participation by 80%. Awarded the Student Life and Leadership Award and named Distinguished Tech Fellow.</p></li>
-
+<span class="tl-title"><strong>Skillion Hawkeye AI Models</strong></span>
+<span class="role">Capstone Project, Advisor: Dr. Michael Rusak</span>
+<ul>
+<li>Developed an end-to-end facial recognition pipeline using YOLO, SORT, FaceNet, and MTCNN for an app</li>
+<li>Tested datasets under varied real-world conditions (group and individual settings) to support product reliability; conducted iterative user testing for an industry sponsor</li>
+</ul></li>
 <li><span class="when">summer 2024</span>
-<span class="tl-title"><strong>Speckle Analysis of Actin Dynamics at the Lamellipodium</strong>, undergraduate researcher</span>
-<p>Built models to classify single-particle trajectories across 60+ data sheets, and presented a poster at the Lehigh Research Symposium.</p></li>
-
+<span class="tl-title"><strong>Speckle Analysis of Actin Dynamics at the Leading Edge of the Lamellipodium</strong></span>
+<span class="role">Undergraduate Researcher</span>
+<ul>
+<li>Developed machine learning models to classify single-particle trajectories across 60+ data sheets, using mean square displacement analysis</li>
+<li>Presented findings in a weekly colloquium and as a poster at the Lehigh Research Symposium</li>
+</ul></li>
 <li><span class="when">september 2023 to may 2026</span>
 <span class="tl-title"><strong>Lead Software Developer, Alexa Assistant for Laboratory Procedures</strong></span>
-<p>At the Nano Human Interface Lab, with Dr. Andrea Harmer, I taught myself Python and built a voice app that guides scientists through materials science procedures and lab equipment. I gathered requirements, ran user tests across beta and live releases, and mentored new lab programmers. <a href="https://nhi.lehigh.edu/alexa">Lehigh NHI Alexa project</a></p></li>
-
+<span class="role">Nano Human Interface Lab, Lehigh University, Advisor: Dr. Andrea Harmer</span>
+<ul>
+<li>Self-taught Python and built an AI-powered voice application (Amazon Alexa) delivering real-time procedural guidance on materials science and lab equipment, deployed end-to-end via the Amazon Developer Console</li>
+<li>Gathered requirements from scientists, ran user testing and iterative improvement across beta and live releases; wrote onboarding documentation and mentored new lab programmers</li>
+<li><a href="https://nhi.lehigh.edu/alexa">Lehigh NHI Alexa project</a></li>
+</ul></li>
 <!-- old site: begin (veggies) -->
 <li><span class="when">earlier</span>
 <span class="tl-title"><img class="logo" src="images/veggies.png" alt="Veggies logo" width="56" height="56"><strong>Veggies: Connecting Farmers with Tech</strong></span>
 <p>An Android app that uses machine learning to ease farming work: timely crop disease detection, weather alerts, a marketplace for selling produce, and crop suggestions by season, location, and soil pH. <a href="https://github.com/beemarsh/Veggies">Code on GitHub</a></p></li>
 <!-- old site: end (veggies) -->
+</ol>
+</section>
+
+<section class="card" id="leadership">
+<h2>leadership</h2>
+<ol class="timeline">
+<li><span class="when">august 2024 to may 2026</span>
+<span class="tl-title"><strong>President, Girls Who Code, Lehigh University Chapter</strong></span>
+<ul>
+<li>Recruited 50+ members; led weekly executive board meetings and 15+ events and cross-institution collaborations</li>
+<li>Secured $9,000+ in sponsorships for Harvard WeCode, raising Lehigh participation by 80%</li>
+<li>Student Life and Leadership Award (Lehigh University); Distinguished Tech Fellow (Harvard WeCode)</li>
+</ul></li>
+<li><span class="when">august 2022 to january 2023</span>
+<span class="tl-title"><strong>Project Manager, Girl Up, United Nations Foundation</strong></span>
+<span class="role">Project Award Winner, Lumbini, Nepal</span>
+<ul>
+<li>Managed a project for Girl Up, the United Nations Foundation&rsquo;s initiative for girls&rsquo; leadership, and won a project award</li>
+</ul></li>
+<li><span class="when">previous</span>
+<span class="tl-title"><strong>Organizer and Mentor, <a href="https://uunchai.org/">Uunchai</a></strong></span>
+<ul>
+<li>Organized programs and mentored participants</li>
+</ul></li>
 </ol>
 </section>
 
